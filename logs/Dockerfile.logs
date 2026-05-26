@@ -1,0 +1,10 @@
+FROM python:3.10
+
+WORKDIR /app
+
+COPY logs/app.py .
+COPY logs/logs.sql .
+
+RUN pip install flask requests
+
+CMD ["python", "app.py"]

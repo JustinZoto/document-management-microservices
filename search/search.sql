@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS search;
+
+CREATE TABLE search (
+    id INTEGER PRIMARY KEY
+);
